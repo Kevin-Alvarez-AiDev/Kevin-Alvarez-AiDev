@@ -7,10 +7,10 @@ I design and build practical LLM-powered applications, autonomous agent workflow
 
 ### 🚀 Featured Projects
 
-* **[enterprise-rag-assistant](https://github.com/Kevin-Alvarez-AiDev/enterprise-rag-assistant)** *(In Progress)*
+* **[enterprise-rag-assistant](https://github.com/Kevin-Alvarez-AiDev/enterprise-rag-assistant)** 
   A Retrieval-Augmented Generation (RAG) API built with Python, FastAPI/Flask, and ChromaDB. Ingests internal PDF/Markdown docs, generates embeddings, and answers questions with **inline source citations** and strict anti-hallucination guardrails.
 
-* **[multi-agent-researcher](https://github.com/Kevin-Alvarez-AiDev/multi-agent-researcher)** *(In Progress)*
+* **[multi-agent-researcher](https://github.com/Kevin-Alvarez-AiDev/multi-agent-researcher)** 
   A multi-agent orchestration pipeline using CrewAI / LangChain. Coordinates specialized agents (Researcher + Analyst) with custom tool-calling to gather live data and generate structured executive briefs.
 
 * **[auraone-operations-hub](https://github.com/Kevin-Alvarez-AiDev/auraone-operations-hub)**
