@@ -13,13 +13,7 @@ I design and build practical LLM-powered applications, autonomous agent workflow
 * **[multi-agent-researcher](https://github.com/Kevin-Alvarez-AiDev/multi-agent-researcher)** 
   A multi-agent orchestration pipeline using CrewAI / LangChain. Coordinates specialized agents (Researcher + Analyst) with custom tool-calling to gather live data and generate structured executive briefs.
 
-* **[auraone-operations-hub](https://github.com/Kevin-Alvarez-AiDev/auraone-operations-hub)**
-  A local Flask and SQLite web application designed for store operations tracking and AI response monitoring. Built to integrate LLM APIs directly into day-to-day business workflows.
 
-* **[openrouter-llm-cli](https://github.com/Kevin-Alvarez-AiDev/openrouter-llm-cli)**
-  A lightweight Python chatbot interface integrated with the OpenRouter API, featuring customizable system prompts, role-based reasoning templates, and clean API key management.
-
----
 
 ### 🛠 Tech Stack & Capabilities
 
